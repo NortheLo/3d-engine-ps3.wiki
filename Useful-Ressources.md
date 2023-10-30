@@ -4,7 +4,7 @@ https://github.com/wargio/tiny3D/blob/9b02ae6e9f21ff15185f8a3846bdca5304d7e0ae/d
 For general principles behind rendering:  
 http://www.opengl-tutorial.org/ 
 For game engine programming in general:  
-https://learnopengl.com/
+https://learnopengl.com/  
 Even if the RSX seems to no have any programmable shaders, but maybe we can do something similar on the SPUs?  
 https://www.shadertoy.com/view/MsB3WR
 
