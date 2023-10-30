@@ -1,5 +1,6 @@
 ## To-Do:
 * Move the camera with the left analog stick
+* filter the analog stick data
 * Read map class
 
 
