@@ -2,5 +2,11 @@
 * Move the camera with the left analog stick
 * Read map class
 
+
 ## To Find Out:
 * If and when a projection matrix is used
+* File structure of maps
+
+## Ideas:
+* Shotgun with much damage and recoil
+* Shoot parts of the enemies 
