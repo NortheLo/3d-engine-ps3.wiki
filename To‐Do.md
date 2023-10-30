@@ -6,6 +6,7 @@
 
 ## To Find Out:
 * If and when a projection matrix is used
+* How ECS systems work and if our project benefits from it.
 * File structure of maps
 
 ## Ideas:
