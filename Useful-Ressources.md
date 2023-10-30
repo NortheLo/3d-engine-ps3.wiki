@@ -6,7 +6,9 @@ http://www.opengl-tutorial.org/
 For game engine programming in general:  
 https://learnopengl.com/  
 Even if the RSX seems to no have any programmable shaders, but maybe we can do something similar on the SPUs?  
-https://www.shadertoy.com/view/MsB3WR
+https://www.shadertoy.com/view/MsB3WR  
+Maths behind 3D:  
+https://learnopengl.com/Getting-started/Coordinate-Systems
 
 # Untested resources  
 For the structure of map files  
