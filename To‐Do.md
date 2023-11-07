@@ -1,4 +1,5 @@
 ## To-Do:
+* Implement delta t for fps independent movement speed
 * Move the camera with the right stick
 * filter the analog stick data
 * Read map class
