@@ -1,11 +1,10 @@
 ## To-Do:
-* Move the camera with the left analog stick
+* Move the camera with the right stick
 * filter the analog stick data
 * Read map class
 
 
 ## To Find Out:
-* If and when a projection matrix is used
 * How ECS systems work and if our project benefits from it.
 * File structure of maps
 
