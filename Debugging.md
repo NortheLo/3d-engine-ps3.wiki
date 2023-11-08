@@ -4,3 +4,6 @@ Steps:
 1. On RHEL ``gdb`` or Debian ``gdb-multiarch``  
 2. ``set arch powerpc:common``  
 3. ``target remote localhost:2345`` 
+
+Additional Notes:  
+Get current instruction adress: rdx + 0x474 (not confirmed)
