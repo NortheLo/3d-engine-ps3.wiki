@@ -8,7 +8,12 @@ https://learnopengl.com/
 Even if the RSX seems to no have any programmable shaders, but maybe we can do something similar on the SPUs?  
 https://www.shadertoy.com/view/MsB3WR  
 Maths behind 3D:  
-https://learnopengl.com/Getting-started/Coordinate-Systems
+https://learnopengl.com/Getting-started/Coordinate-Systems  
+http://www.opengl-tutorial.org/beginners-tutorials/tutorial-3-matrices/  
+Old homebrews:  
+http://platonicrobot.com/filehost/specific.php?idnum=187  
+Spanish tutorial for tiny3d:  
+https://www.elotrolado.net/hilo_tutorial-tiny3d_1551153  
 
 # Untested resources  
 For the structure of map files  
